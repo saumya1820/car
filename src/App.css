@@ -1,0 +1,65 @@
+/* --- Google Font Import --- */
+/* You can add this to your index.html or here at the top of your main CSS file. */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap');
+
+/*
+  --- CSS Variables (Root) ---
+  Defining colors and fonts here makes it easy to keep your design consistent
+  and change it later from one single place.
+*/
+:root {
+  --primary-font: 'Montserrat', sans-serif; /* For headings */
+  --secondary-font: 'Roboto', sans-serif;   /* For body text */
+  --background-color: #121212;
+  --surface-color: #1e1e1e;
+  --primary-text-color: #eeeeee;
+  --secondary-text-color: #cccccc;
+  --accent-color: #c00; /* Deep Red */
+  --accent-color-hover: #a00;
+}
+
+/* --- Basic CSS Reset --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Global Body Styles --- */
+body {
+  font-family: var(--secondary-font);
+  background-color: var(--background-color);
+  color: var(--primary-text-color);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* --- Global Typography --- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--primary-font);
+  font-weight: 700;
+}
+
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+/* --- Main App Layout --- */
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex-grow: 1; /* Ensures the main content area takes up available space */
+}
+
+/* --- Smooth Scrolling --- */
+html {
+  scroll-behavior: smooth;
+}

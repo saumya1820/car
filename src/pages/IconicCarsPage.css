@@ -1,0 +1,144 @@
+/* --- Base Styles for the New Gallery Page --- */
+.new-gallery-page {
+  background-color: #111111;
+  color: #ffffff;
+  padding-top: 60px; /* Adjust if you have a fixed top navbar */
+}
+
+/* --- Gallery Hero Section --- */
+.gallery-hero {
+  position: relative;
+  height: 100vh; /* Full screen height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  /* REMOVE background-image property as we're using video */
+  overflow: hidden; /* Ensure video doesn't overflow */
+}
+
+.gallery-hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: 0;
+  transform: translate(-50%, -50%);
+  object-fit: cover; /* This is key to making the video act like background-size: cover */
+}
+
+
+.gallery-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1; /* Ensure overlay is above video but below text */
+}
+
+.gallery-hero-content {
+  position: relative;
+  z-index: 2; /* Ensure text is above video and overlay */
+}
+
+.gallery-hero-content h1 {
+  font-size: 5rem;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+}
+
+/* --- Reusable Outline Button Style --- */
+.outline-button {
+  display: inline-block;
+  padding: 12px 35px;
+  border: 1px solid #ffffff;
+  border-radius: 30px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.outline-button:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* --- Car Listings Section --- */
+.car-list-section {
+  padding: 4rem 8%;
+}
+
+.car-item {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  margin-bottom: 6rem;
+}
+
+/* Layout A: Image Left, Text Right */
+.car-item.layout-a {
+  flex-direction: row;
+}
+
+/* Layout B: Text Left, Image Right */
+.car-item.layout-b {
+  flex-direction: row-reverse;
+}
+
+.car-image-container,
+.car-text-container {
+  flex: 1; /* Each takes up half the space */
+}
+
+.car-image-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.car-text-container h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1.5px;
+}
+
+.car-text-container p {
+  font-size: 1.1rem;
+  color: #a0a0a0;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  max-width: 500px; /* Limit text width for readability */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 900px) {
+  .car-item,
+  .car-item.layout-b {
+    flex-direction: column; /* Stack image and text vertically */
+    text-align: center;
+  }
+  
+  .car-text-container p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-hero-content h1 {
+    font-size: 3rem;
+  }
+  
+  .car-text-container h2 {
+    font-size: 2rem;
+  }
+}

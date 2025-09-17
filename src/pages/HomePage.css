@@ -1,0 +1,489 @@
+/* --- New CSS Variables for the Light Green/Dark Theme --- */
+:root {
+  --light-green: #e0ffee; /* A light, soft green */
+  --dark-green: #3a8a61; /* Darker green for accents */
+  --dark-background: #1a1a1a;
+  --medium-gray: #333333;
+  --light-text: #ffffff;
+  --dark-text: #1a1a1a;
+  --subtle-text: #8a8a8a;
+  --border-color: #444444;
+}
+
+/* --- Base Styles for Homepage --- */
+.autodealer-homepage {
+  background-color: var(--dark-background);
+  color: var(--light-text);
+  font-family: 'Inter', sans-serif; /* A modern font like in the design */
+  padding-top: 60px; /* Adjust for fixed navbar if you have one */
+}
+
+.autodealer-homepage h1, .autodealer-homepage h2, .autodealer-homepage h3 {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--dark-text); /* Default for light sections */
+}
+
+.autodealer-homepage h1 {
+  font-size: 3.5rem;
+  line-height: 1.1;
+}
+
+.autodealer-homepage h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--dark-text); /* Default for light sections */
+}
+
+.autodealer-homepage p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.autodealer-homepage a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* --- Reusable Button Styles --- */
+.explore-button, .learn-more-button, .discover-more-button, .start-journey-button {
+  display: inline-block;
+  padding: 15px 30px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.explore-button {
+  background-color: var(--dark-green);
+  color: var(--light-text);
+}
+
+.explore-button:hover {
+  background-color: #2e6e4a; /* Slightly darker green */
+}
+
+.learn-more-button {
+  background-color: var(--dark-green);
+  color: var(--light-text);
+}
+
+.learn-more-button:hover {
+  background-color: #2e6e4a;
+}
+
+.discover-more-button {
+  background-color: transparent;
+  border: 2px solid var(--dark-green);
+  color: var(--dark-green);
+}
+
+.discover-more-button:hover {
+  background-color: var(--dark-green);
+  color: var(--light-text);
+}
+
+.start-journey-button {
+  background-color: var(--dark-green);
+  color: var(--light-text);
+}
+
+.start-journey-button:hover {
+  background-color: #2e6e4a;
+}
+
+/* --- Hero Section (Dribbble Visuals) --- */
+.hero-section-dealer {
+  position: relative;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0 5%;
+  background: url('https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+}
+
+.hero-overlay-dealer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(17, 17, 17, 1) 0%, rgba(17, 17, 17, 0.2) 100%);
+}
+
+.hero-content-dealer {
+  position: relative;
+  text-align: center;
+  margin-bottom: 2rem; /* Adjusted as no filter box below it */
+  z-index: 1; /* Ensure text is above overlay */
+}
+
+.hero-content-dealer h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #ffffff; /* Ensure hero text is white */
+}
+
+.hero-content-dealer p {
+  font-size: 1.2rem;
+  color: #cccccc;
+  max-width: 600px;
+}
+
+/* Removed search-filter-box styling */
+
+
+/* --- Milestones Section (Integrated) --- */
+.milestones-section-integrated {
+  background-color: var(--light-green);
+  padding: 4rem 5% 6rem;
+  text-align: center;
+}
+
+.milestones-section-integrated h2 {
+  color: var(--dark-text);
+}
+
+.milestones-grid-integrated {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto 3rem;
+}
+
+.milestone-item-integrated {
+  background-color: #ffffff; /* White background for cards */
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  color: var(--dark-text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.milestone-item-integrated:hover {
+  transform: translateY(-5px);
+}
+
+.milestone-icon-integrated img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 1rem;
+  filter: invert(30%) sepia(100%) saturate(200%) hue-rotate(90deg) brightness(60%); /* Makes it a dark green */
+}
+
+
+.milestone-item-integrated h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: var(--dark-text);
+}
+
+.milestone-item-integrated p {
+  font-size: 0.95rem;
+  color: var(--subtle-text);
+}
+
+/* --- Feature Section 1 --- */
+.feature-section-1 {
+  background-color: var(--light-green);
+  padding: 4rem 5%;
+}
+
+.feature-content-1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.feature-content-1 .text-block {
+  flex: 1;
+  max-width: 500px;
+  color: var(--dark-text);
+}
+
+.feature-content-1 .text-block h2 {
+  text-align: left;
+  margin-bottom: 1.5rem;
+  font-size: 2.2rem;
+  color: var(--dark-text); /* Ensure heading color */
+}
+
+.feature-content-1 .text-block p {
+  margin-bottom: 2rem;
+  color: var(--subtle-text);
+}
+
+.feature-content-1 .image-block {
+  flex: 1;
+  max-width: 600px;
+}
+
+.feature-content-1 .image-block img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+/* --- Why It Matters Section --- */
+.why-it-matters-section {
+  background-color: var(--dark-background);
+  padding: 6rem 5%;
+}
+
+.why-it-matters-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.why-it-matters-content .text-column {
+  flex: 1;
+  max-width: 500px;
+}
+
+.why-it-matters-content .text-column h3 {
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+  color: var(--light-text);
+  text-align: left;
+}
+
+.why-it-matters-content .text-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.why-it-matters-content .text-column li {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  position: relative;
+  padding-left: 1.5rem;
+  color: var(--secondary-text-color);
+}
+
+.why-it-matters-content .text-column li::before {
+  content: '✓'; /* Checkmark icon */
+  position: absolute;
+  left: 0;
+  color: var(--dark-green);
+  font-weight: bold;
+}
+
+.why-it-matters-content .image-column {
+  flex: 1;
+  max-width: 600px;
+}
+
+.why-it-matters-content .image-column img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Impact Grid Section --- */
+.impact-grid-section {
+  background-color: var(--dark-background);
+  padding: 4rem 5%;
+}
+
+.impact-grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.impact-item {
+  background-color: var(--medium-gray);
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  color: var(--light-text);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.impact-item:hover {
+  transform: translateY(-5px);
+}
+
+.impact-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.impact-item h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: var(--light-text);
+}
+
+.impact-item p {
+  font-size: 0.95rem;
+  color: var(--secondary-text-color);
+}
+
+/* --- Expert Insights Section --- */
+.expert-insights-section {
+  background-color: var(--medium-gray); /* Darker gray for this section */
+  padding: 6rem 5%;
+  text-align: center;
+}
+
+.expert-insights-section h2 {
+  color: var(--light-text);
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  color: var(--secondary-text-color);
+  margin-bottom: 3rem;
+  font-size: 1.1rem;
+  display: block; /* Ensures margin works */
+}
+
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.insight-card {
+  background-color: var(--dark-background);
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: left;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.insight-card:hover {
+  transform: translateY(-5px);
+}
+
+.insight-card p {
+  font-style: italic;
+  margin-bottom: 1.5rem;
+  color: var(--light-text);
+}
+
+.insight-card span {
+  display: block;
+  font-weight: bold;
+  color: var(--dark-green);
+  margin-bottom: 1rem;
+}
+
+.insight-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--subtle-text);
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
+
+/* If you need image icons here, you'd add styling for img */
+/* .platform-icon img {
+  width: 20px;
+  height: 20px;
+  filter: invert(50%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(150%);
+} */
+
+/* --- CTA Section --- */
+.cta-section {
+  background-color: var(--light-green);
+  padding: 6rem 5%;
+  text-align: center;
+}
+
+.cta-section h2 {
+  color: var(--dark-text);
+  margin-bottom: 2.5rem;
+}
+
+/* --- Homepage Footer --- */
+.homepage-footer {
+  background-color: #121212; /* Darker than dark-background */
+  color: #888;
+  padding: 2rem 5%;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 1024px) {
+  .hero-content-dealer h1 {
+    font-size: 3rem;
+  }
+  .feature-content-1, .why-it-matters-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .feature-content-1 .text-block, .why-it-matters-content .text-column {
+    max-width: 100%;
+  }
+  .feature-content-1 .text-block h2, .why-it-matters-content .text-column h3 {
+    text-align: center;
+  }
+  .feature-content-1 .image-block, .why-it-matters-content .image-column {
+    max-width: 80%;
+  }
+}
+
+@media (max-width: 768px) {
+  .autodealer-homepage h1 {
+    font-size: 2.5rem;
+  }
+  .autodealer-homepage h2 {
+    font-size: 2rem;
+  }
+  .hero-section-dealer {
+    padding-top: 5rem;
+  }
+  .milestones-grid-integrated, .insights-grid, .impact-grid-container {
+    grid-template-columns: 1fr; /* Stack columns on small screens */
+  }
+  .milestone-item-integrated, .insight-card, .impact-item {
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .autodealer-homepage h1 {
+    font-size: 2rem;
+  }
+  .autodealer-homepage p {
+    font-size: 1rem;
+  }
+  .explore-button, .learn-more-button, .discover-more-button, .start-journey-button {
+    padding: 12px 20px;
+    font-size: 0.9rem;
+  }
+}
